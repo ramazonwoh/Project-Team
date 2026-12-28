@@ -1,0 +1,170 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Mulish', sans-serif;
+}
+
+body {
+    background-color: whitesmoke;
+    padding: 20px;
+}
+
+.box-header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 15px auto;
+    padding: 15px 35px;
+    background-color: teal;
+    width: fit-content;
+    border-radius: 15px;
+    box-shadow: 0 8px 15px darkslategray;
+    transition: 0.3s;
+}
+
+.box-header:hover {
+    background-color: darkslategray;
+    transform: scale(1.05);
+}
+
+.text-link {
+    text-decoration: none;
+    font-size: 30px;
+    font-weight: 800;
+    color: aliceblue;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.box-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    max-width: 1050px;
+    margin: 25px auto;
+    padding: 25px;
+    background-color: gainsboro;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px gray;
+}
+
+.box {
+    background-color: teal;
+    color: aliceblue;
+    padding: 25px;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 12px;
+    transition: 0.3s;
+    box-shadow: 0 4px 10px darkslategray;
+}
+
+.box:hover {
+    transform: translateY(-6px);
+    background-color: darkcyan;
+}
+
+.text-badge {
+    background-color: gold;
+    color: darkslategray;
+    font-size: 13px;
+    font-weight: 800;
+    padding: 5px 12px;
+    border-radius: 20px;
+    width: fit-content;
+}
+
+.text-title {
+    color: lightcyan;
+    font-size: 21px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.text-icon {
+    color: gold;
+    font-size: 23px;
+}
+
+.text {
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 1.6;
+    color: white;
+}
+
+.box-1 {
+    grid-column: span 2;
+    background-color: darkslategray;
+}
+
+.box-1:hover {
+    background-color: teal;
+}
+
+.box-2 {
+    background-color: darkcyan;
+}
+
+.box-6 {
+    grid-column: span 3;
+    background-color: darkslategray;
+}
+
+.box-6:hover {
+    background-color: teal;
+}
+
+.box-features {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 5px;
+}
+
+.text-tag {
+    background-color: teal;
+    color: lightcyan;
+    padding: 8px 14px;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.box-7 {
+    grid-column: span 2;
+}
+
+.box-8 {
+    background-color: darkslategray;
+}
+
+.text-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 8px;
+    padding: 12px 18px;
+    background-color: gold;
+    color: darkslategray;
+    text-decoration: none;
+    font-weight: 800;
+    font-size: 15px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.text-btn:hover {
+    background-color: lightcyan;
+    transform: scale(1.03);
+}
